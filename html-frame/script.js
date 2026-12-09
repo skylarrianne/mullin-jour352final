@@ -50,7 +50,7 @@ beforeButton.addEventListener("click", function() {
 afterButton.addEventListener("click", function() {
 
     changeImage(
-        "images/after.jpg",
+        "images/after.jfif",
         "More recent photograph of the location.",
         "More recent view of the landscape.",
         afterButton

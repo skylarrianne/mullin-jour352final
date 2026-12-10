@@ -49,8 +49,6 @@ beforeButton.addEventListener("click", function() {
 // After button
 afterButton.addEventListener("click", function() {
 
-    alert("The After button is working!");
-
     changeImage(
         "after.jfif",
         "More recent photograph of the location.",

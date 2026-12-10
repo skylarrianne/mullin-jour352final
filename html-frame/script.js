@@ -39,8 +39,8 @@ beforeButton.addEventListener("click", function() {
 
     changeImage(
         "before.jpg",
-        "Earlier photograph of the location.",
-        "Earlier view of Elijah's General Store.",
+        "Elijah's General Store before flooding.",
+        "Earlier photo of Elijah's General Store.",
         beforeButton
     );
 
@@ -51,8 +51,8 @@ afterButton.addEventListener("click", function() {
 
     changeImage(
         "after.jfif",
-        "More recent photograph of the location.",
-        "More recent view of Elijah's General Store.",
+        "Elijah's General Store after Thanksgiving flooding.",
+        "More recent photo of Elijah's General Store.",
         afterButton
     );
 

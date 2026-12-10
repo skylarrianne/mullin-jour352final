@@ -108,7 +108,7 @@ blockquote.pullquote cite {
     height: auto;
     margin: 30px auto;
     display: block;
-    object-position: left;
+    margin-right: 15px;
 }
 
 /* Story text */

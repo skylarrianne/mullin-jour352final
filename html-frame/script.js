@@ -38,7 +38,7 @@ function changeImage(photo, description, altText, button) {
 beforeButton.addEventListener("click", function() {
 
     changeImage(
-        "images/before.jpg",
+        "before.jpg",
         "Earlier photograph of the location.",
         "Earlier view of the landscape.",
         beforeButton
@@ -50,7 +50,7 @@ beforeButton.addEventListener("click", function() {
 afterButton.addEventListener("click", function() {
 
     changeImage(
-        "images/after.jfif",
+        "after.jfif",
         "More recent photograph of the location.",
         "More recent view of the landscape.",
         afterButton

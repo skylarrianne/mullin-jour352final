@@ -102,7 +102,7 @@ blockquote.pullquote cite {
 }
 
 /* images */
-.imgage {
+.floodimage {
     width: 100%;
     max-width: 600px !important;
     height: auto;
@@ -114,7 +114,7 @@ blockquote.pullquote cite {
 
 h2 {
     font-size: 24px;
-    color: #349ab6;
+    color: #344A50;
     font-weight: bold;
     margin-top: 40px;
     margin-bottom: 20px;

@@ -110,12 +110,6 @@ blockquote.pullquote cite {
     float: left;
 }
 
-.photo-caption {
-    white-space: nowrap;
-    margin-top: 8px;
-    text-align: left;
-    clear: left;
-}
 /* Story text */
 
 h2 {

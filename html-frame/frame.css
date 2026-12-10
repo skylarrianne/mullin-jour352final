@@ -1,6 +1,6 @@
 /* Story Topper */
 .topper {
-    width: 100%;
+    width: 100vw;
     height: 550px;
     overflow: hidden;
     position: relative;

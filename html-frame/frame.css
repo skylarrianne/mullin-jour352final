@@ -104,7 +104,7 @@ blockquote.pullquote cite {
 /* images */
 .img {
     width: 100%;
-    max-width: 800px;
+    max-width: 600px !important;
     height: auto;
     margin: 30px auto;
     display: block;

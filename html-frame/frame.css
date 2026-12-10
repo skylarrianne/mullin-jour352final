@@ -11,6 +11,7 @@
     height: 100%;
     object-fit: cover;
     object-position: center;
+    display: block;
 }
 
 .topperwords {
@@ -80,7 +81,7 @@
 
 /* Pull Quote */
 
-.blockquote.pullquote {
+blockquote.pullquote {
     color: #344A50;
     font-size: 24px;
     font-style: italic;

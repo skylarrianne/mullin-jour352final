@@ -102,7 +102,7 @@ blockquote.pullquote cite {
 }
 
 /* images */
-.img {
+.imgage {
     width: 100%;
     max-width: 600px !important;
     height: auto;
@@ -121,11 +121,5 @@ h2 {
 }
 
 body {
-    font-family: 'Special Elite', serif;
-}
-
-
-
-h2 {
-    color: red !important;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
 }

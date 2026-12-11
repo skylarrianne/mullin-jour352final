@@ -1,0 +1,125 @@
+/* Story Topper */
+
+.topper {
+    width: 100%;
+    height: 550px;
+    overflow: hidden;
+    position: relative;
+}
+
+.topperimage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+}
+
+.topperwords {
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 40px;
+    background-color: rgba(0, 0, 0, 0.55);
+    color: white;
+    position: absolute;
+}
+
+
+/* Before and After Comparison */
+
+.before-after {
+    max-width: 800px;
+    margin: 50px auto;
+    text-align: center;
+}
+
+#comparison-image {
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    transition: opacity 0.5s ease;
+}
+
+#comparison-image.fade {
+    opacity: 0;
+}
+
+.comparison-buttons {
+    margin-top: 20px;
+}
+
+.comparison-buttons button {
+    padding: 10px 25px;
+    margin: 5px;
+    border: 2px solid #344A50;
+    background-color: white;
+    color: #344A50;
+    cursor: pointer;
+}
+
+.comparison-buttons button.active {
+    background-color: #344A50;
+    color: white;
+}
+
+.comparison-buttons button:hover {
+    background-color: #536E70;
+    color: white;
+}
+
+.photo-caption {
+    font-size: 13px;
+    color: #666666;
+    margin-top: 10px;
+}
+
+
+#comparison-caption {
+    font-style: italic !important;
+}
+
+
+/* Pull Quote */
+
+blockquote.pullquote {
+    color: #344A50;
+    font-size: 24px;
+    font-style: italic;
+    font-weight: bold;
+    text-align: center;
+    border-left: 5px solid #344A50;
+    padding: 20px 30px;
+    margin: 40px auto;
+}
+
+blockquote.pullquote cite {
+    display: block;
+    font-size: 16px;
+    font-style: normal;
+    font-weight: normal;
+    margin-top: 15px;
+}
+
+/* images */
+.floodimage {
+    width: 75%;
+    max-width: 700px !important;
+    height: auto;
+    margin: 10px 0 0 0;
+    display: block;
+}
+
+/* Story text */
+
+h2 {
+    font-size: 24px;
+    color: #344A50;
+    font-weight: bold;
+    margin-top: 40px;
+    margin-bottom: 20px;
+}
+
+body {
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
